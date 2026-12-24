@@ -1,0 +1,35 @@
+{
+  "n_rows_csv": 167,
+  "n_discovery": 137,
+  "spearman_devE_devPi": {
+    "rho": 0.21577650419101307,
+    "p": 0.01132964891612543,
+    "n": 137
+  },
+  "spearman_devE_abs1mA": {
+    "rho": 0.14646144081244047,
+    "p": 0.08767310123234921,
+    "n": 137
+  },
+  "linear_devPi_vs_abs1mA": {
+    "slope": 1.0517054370193275,
+    "intercept": 0.0015977543609663192,
+    "pearson_r": 0.9964536341869702,
+    "r2": 0.9929198450844202,
+    "n": 137
+  },
+  "low_devE_12": [
+    {"arm": "flux_R1_cnn_k2_lam0.03_s0", "dataset": "R1", "unroll": "2", "dev_E": 0.034333891883996284, "dev_Pi": 0.12348794035909509},
+    {"arm": "arch_r1fno_m4_s6", "dataset": "R1", "unroll": "1", "dev_E": 0.0353807518247778, "dev_Pi": 0.1470136982412646},
+    {"arm": "flux_R2_cnn_k2_lam0.003_s0", "dataset": "R2", "unroll": "2", "dev_E": 0.0451539817563005, "dev_Pi": 0.5014813619343129},
+    {"arm": "anchor_R2cnn_u1_lam0_s2", "dataset": "R2", "unroll": "1", "dev_E": 0.05162713580563993, "dev_Pi": 0.4316326563425563},
+    {"arm": "cnn_R2_s2", "dataset": "R2", "unroll": "1", "dev_E": 0.05187588583149167, "dev_Pi": 0.4306570021454756},
+    {"arm": "arch_r2fno_m4_s6", "dataset": "R2", "unroll": "1", "dev_E": 0.05949965756769699, "dev_Pi": 0.11325099448819789},
+    {"arm": "bsp_R2_cnn_mu0.1_s2", "dataset": "R2", "unroll": "1", "dev_E": 0.059842745554934504, "dev_Pi": 0.4400149439633541},
+    {"arm": "bsp_R2_cnn_mu1_s2", "dataset": "R2", "unroll": "1", "dev_E": 0.06255197711716766, "dev_Pi": 0.21226598069186808},
+    {"arm": "flux_R2_cnn_k2_lam0.01_s0", "dataset": "R2", "unroll": "2", "dev_E": 0.06546313073234063, "dev_Pi": 0.20620703143818714},
+    {"arm": "arch_r2fno_m4_s5", "dataset": "R2", "unroll": "1", "dev_E": 0.06613531924573625, "dev_Pi": 0.14752190241015098},
+    {"arm": "arch_r2cnn_w16", "dataset": "R2", "unroll": "1", "dev_E": 0.06758751297201795, "dev_Pi": 0.18302778327813926},
+    {"arm": "bsp_R2_cnn_mu1_s0", "dataset": "R2", "unroll": "1", "dev_E": 0.07265528896912968, "dev_Pi": 0.24100839071005078}
+  ]
+}
