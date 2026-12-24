@@ -1,0 +1,21 @@
+{
+  "description": "R2-CNN current-pipeline unroll-1 lambda=0 control (seeds 0-2), matched to legacy unroll-1 and current unroll-2 baselines.",
+  "config": {"dataset": "R2", "architecture": "cnn", "width": 32, "modes": 12, "lam": 0.0, "unroll": 1, "steps": 6000, "band": [10, 16], "knu": 21, "flux_every": 1},
+  "seeds": [
+    {"seed": 0, "dev_E": 0.188872, "dev_Pi": 0.582526, "rmse_field": 0.835995, "A_Pi_band": 0.422196, "sign_consistency": 1.0, "wall_s": 552.05, "completed_steps": 6000, "unroll": 1, "lam": 0.0, "width": 32, "modes": 12, "band": [10, 16], "knu": 21},
+    {"seed": 1, "dev_E": 0.114377, "dev_Pi": 0.37096, "rmse_field": 0.748728, "A_Pi_band": 0.637105, "sign_consistency": 1.0, "wall_s": 556.94, "completed_steps": 6000, "unroll": 1, "lam": 0.0, "width": 32, "modes": 12, "band": [10, 16], "knu": 21},
+    {"seed": 2, "dev_E": 0.052276, "dev_Pi": 0.429881, "rmse_field": 0.784043, "A_Pi_band": 0.574183, "sign_consistency": 1.0, "wall_s": 637.45, "completed_steps": 6000, "unroll": 1, "lam": 0.0, "width": 32, "modes": 12, "band": [10, 16], "knu": 21}
+  ],
+  "median": {"dev_E": 0.114377, "dev_Pi": 0.429881, "rmse_field": 0.784043, "A_Pi_band": 0.574183},
+  "range": {"dev_E": [0.052276, 0.188872], "dev_Pi": [0.37096, 0.582526], "rmse_field": [0.748728, 0.835995], "A_Pi_band": [0.422196, 0.637105]},
+  "baselines": {
+    "legacy_unroll1_lambda0": {"dev_E": [0.157978, 0.076417, 0.051876], "dev_Pi": [0.57363, 0.336598, 0.430657], "rmse_field": [0.826761, 0.777018, 0.784035], "median_dev_E": 0.076417, "median_dev_Pi": 0.430657, "median_rmse": 0.784035},
+    "current_unroll2_lambda0": {"dev_E": [0.219441, 0.280822, 0.372212], "dev_Pi": [0.575932, 0.428747, 0.488468], "rmse_field": [0.734788, 0.717433, 0.713412], "median_dev_E": 0.280822, "median_dev_Pi": 0.488468, "median_rmse": 0.717433}
+  },
+  "descriptive_median_ratios": {
+    "pipeline_current_u1_over_legacy_u1": {"dev_E": 1.496748, "dev_Pi": 0.998198, "rmse": 1.00001},
+    "unroll_current_u2_over_current_u1": {"dev_E": 2.455231, "dev_Pi": 1.136287, "rmse": 0.915043},
+    "total_current_u2_over_legacy_u1": {"dev_E": 3.674863, "dev_Pi": 1.134239, "rmse": 0.915052}
+  },
+  "note": "Three seeds per cohort; medians are descriptive and no significance test is claimed."
+}
