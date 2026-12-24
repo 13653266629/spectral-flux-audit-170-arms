@@ -16,7 +16,7 @@ code/
   flux_loss.py             training script (CNN / FNO, MSE + flux loss)
   rebuild_statistics.py    reproduces headline statistics from the CSV
 data/
-  arms_summary_L40.csv     167 audited arms with matched L=40 summary metrics
+  arms_summary_L40.csv     167 audited arms (compact 7-column extract)
   reproduced_statistics.json
   three_arm_unroll_control.json
 README.md
@@ -37,7 +37,7 @@ This reads `data/arms_summary_L40.csv` and writes `data/reproduced_statistics.js
 - `Spearman(dev_E, |1 - A_Pi|) = 0.1465`, `p = 0.0877`;
 - linear fit `dev_Pi = 1.0517 * |1 - A_Pi| + 0.0016`, `R^2 = 0.9929`.
 
-The `arms_summary_L40.csv` file has one row per arm with 27 columns (configuration labels, `dev_E`, `dev_Pi`, `dev_PiE`, shape correlations, rmse, `A_Pi`, band means, sign consistency, source batch and wall time). The paper audits 170 arms in total; this table is the 167-arm subset for which matched `L = 40` summaries were compiled. The five `N = 128` P1-1 arms and the remaining full per-arm records are not included here.
+The `arms_summary_L40.csv` file is a compact 7-column extract (`arm`, `dataset`, `architecture`, `unroll`, `dev_E`, `dev_Pi`, `abs_1_minus_A_Pi`) covering 167 audited arms with matched `L = 40` summaries. The paper audits 170 arms in total; the five `N = 128` P1-1 arms and the remaining full per-arm records are not included here. The full 27-column table (adding `dev_PiE`, shape correlations `r_Pi` and `r_PiE`, `rmse`, `A_Pi`, band means, sign consistency, source batch and wall time) is in the per-arm archive available on request.
 
 ## Three-arm unroll control
 
@@ -55,6 +55,7 @@ Descriptive median decomposition (three seeds, no significance test claimed): th
 
 To keep the public repository small, the following are available from the corresponding author upon reasonable request:
 
+- the full 27-column `L = 40` summary table;
 - full per-arm rollout curves and per-arm JSON records for all 170 arms;
 - reference-state snapshots and input windows;
 - trained model weights;
